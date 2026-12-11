@@ -1,0 +1,16 @@
+# Only the reviewed source bundle belongs in the submission.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/stage2_config.toml
+!/reference.json
+!/reproduce.py
+!/src/
+/src/*
+!/src/audit.py
+!/src/compare_models.py
+!/src/development_figures.py
+!/src/final_test.py
+!/src/verify_development.py

@@ -1,0 +1,19 @@
+{
+  "locked_model": "Forest",
+  "python": "3.13.2",
+  "config_sha256": "26db7c98dd0bcfe12e3011598ace1ba9263a872f405bf0e1e1535cef4717081a",
+  "sha256": {
+    "split_manifest.csv": "4c41d5a7533adbc2a1a157baee37700b001e07cf2abbe84cf15644a0e1c220e3",
+    "stage2/selection.json": "d1070b84c444ef43871f958075341410daf5976254f0e10174a0f30b9f2bb334",
+    "stage2/comparison.csv": "1b5fb37545bfe713d1b1897ec3dc8a4170c8da94123a4e11fdc6213e9f53d684",
+    "stage2/fold_metrics.csv": "afbdffd15b7b659f4944ca8f094e684dc9345b37887ac24db8060cbbf6cc8f9f",
+    "stage2/pooled_metrics.csv": "ee9a0c2c86d30349a25e4df244c5fc449328fb5acce7f68b4616f57599f227ee",
+    "stage2/oof_predictions.csv": "fe2f3aea44bdf239abdd653f8a470b932d4c27e26c8f490b82988757f77abcce",
+    "stage2/field_audit.csv": "cd0f4b58f55be54155fca0134837225be1c1191da8188c4f6381059a22b306c9",
+    "stage2/permutation.csv": "f0df19e7ebbe14cbc5ac83604b2e74c0ea7f6cff99c77a4bc2c4ad4a77ed4fa6",
+    "stage3/final/confusion.csv": "6d221cae8ee629ffa8f6be5218b60d6ad505f1323b8f87d83daccedcb03f1df7",
+    "stage3/final/test_predictions.csv": "06cb726f5dcce763c1cb2f2ffa21eaccad52720ebbef6cbcdd84608243820972",
+    "stage3/final/metrics.csv": "eae8824c243f01bc87c97f33eeffe6414a955b2ad45e05580c0e5dec48df041b",
+    "stage3/final/training_manifest.csv": "5259c5db44e8979d42468d5a7684bbf8d7353499757b1d0045f786f886e8a4ea"
+  }
+}

@@ -1,0 +1,5 @@
+# The model lock identifies the original configuration bytes, including line endings.
+/stage2_config.toml -text
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
